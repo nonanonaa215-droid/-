@@ -1,0 +1,6 @@
+{
+  "name": "3D Battlefield FPS Simulator",
+  "description": "An immersive 3D first-person shooter browser game styled as Battlefield 1. Features 11v11 AI battles across a large war map with trench warfare, mud, dynamic weather, custom classes, custom synthesized sound effects, and mobile-responsive virtual controls.",
+  "requestFramePermissions": ["autoplay"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
